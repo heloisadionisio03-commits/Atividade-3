@@ -19,3 +19,5 @@ Route::get('/', function () {
 });
 
 route::get('/bakery', [ptincipalcontroller::class, 'bakery']);
+
+route::get('sobre-nos',[ptincipalcontroller::class,'sobre-nos']);
